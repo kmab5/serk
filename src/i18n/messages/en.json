@@ -1,0 +1,89 @@
+{
+    "meta": {
+        "title": "Serk General Trading PLC",
+        "description": "Your trusted partner in global trade - Import, Export & Distribution"
+    },
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "services": "Services",
+        "contact": "Contact"
+    },
+    "hero": {
+        "tagline": "Your Gateway to Global Trade",
+        "subtitle": "Connecting Ethiopia to the world through quality products and reliable service",
+        "cta": "Explore Our Services",
+        "scrollHint": "Scroll to explore"
+    },
+    "about": {
+        "title": "About Serk",
+        "subtitle": "Building bridges in global commerce since 2015",
+        "description": "Serk General Trading PLC is a leading Ethiopian trading company specializing in import, export, and distribution of quality goods. With a commitment to excellence and integrity, we connect local businesses with international markets.",
+        "stats": {
+            "years": "Years of Excellence",
+            "partners": "Global Partners",
+            "products": "Product Categories",
+            "customers": "Happy Customers"
+        },
+        "values": {
+            "title": "Our Values",
+            "integrity": "Integrity",
+            "integrityDesc": "We conduct business with honesty and transparency",
+            "quality": "Quality",
+            "qualityDesc": "We deliver only the finest products to our customers",
+            "reliability": "Reliability",
+            "reliabilityDesc": "Our partners trust us to deliver on time, every time"
+        }
+    },
+    "services": {
+        "title": "Our Services",
+        "subtitle": "Comprehensive trading solutions for your business",
+        "import": {
+            "title": "Import Services",
+            "description": "We source high-quality products from trusted international suppliers across Asia, Europe, and the Americas."
+        },
+        "export": {
+            "title": "Export Services",
+            "description": "We help Ethiopian businesses reach global markets with premium local products including coffee, textiles, and more."
+        },
+        "distribution": {
+            "title": "Distribution",
+            "description": "Nationwide logistics network ensuring your products reach every corner of Ethiopia efficiently."
+        },
+        "consulting": {
+            "title": "Trade Consulting",
+            "description": "Expert guidance on international trade regulations, customs procedures, and market entry strategies."
+        }
+    },
+    "contact": {
+        "title": "Get In Touch",
+        "subtitle": "Ready to grow your business? Let's talk.",
+        "form": {
+            "name": "Your Name",
+            "email": "Email Address",
+            "message": "Your Message",
+            "submit": "Send Message"
+        },
+        "info": {
+            "address": "Bole Road, Addis Ababa, Ethiopia",
+            "phone": "+251 911 123 456",
+            "email": "info@serktrading.com"
+        }
+    },
+    "footer": {
+        "copyright": "© 2024 Serk General Trading PLC. All rights reserved.",
+        "tagline": "Connecting Ethiopia to the World",
+        "description": "Serk General Trading PLC is your trusted partner in international trade, connecting Ethiopian businesses with global markets since 2015.",
+        "quickLinks": {
+            "title": "Quick Links"
+        },
+        "servicesTitle": "Our Services",
+        "contactTitle": "Contact Info",
+        "followUs": "Follow Us",
+        "backToTop": "Back to Top",
+        "madeWith": "Made with"
+    },
+    "loading": {
+        "text": "Loading Experience..."
+    }
+}

@@ -1,0 +1,378 @@
+@import "tailwindcss";
+
+:root {
+    /* Brand Colors - Serk General Trading */
+    --primary: #e9bd20;
+    --secondary: #19a399;
+    --white: #fef8f9;
+    --black: #2a3032;
+
+    /* Derived colors */
+    --primary-light: #f0d050;
+    --primary-dark: #c9a010;
+    --secondary-light: #2bc4b8;
+    --secondary-dark: #128079;
+
+    --background: var(--black);
+    --foreground: var(--white);
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-primary: var(--primary);
+    --color-secondary: var(--secondary);
+    --color-primary-light: var(--primary-light);
+    --color-primary-dark: var(--primary-dark);
+    --color-secondary-light: var(--secondary-light);
+    --color-secondary-dark: var(--secondary-dark);
+    --color-brand-white: var(--white);
+    --color-brand-black: var(--black);
+    --font-sans: var(--font-montserrat);
+    --font-mono: var(--font-geist-mono);
+}
+
+/* Custom utilities for 3D scene */
+.scene-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 0;
+}
+
+.ui-overlay {
+    position: relative;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.ui-overlay > * {
+    pointer-events: auto;
+}
+
+/* Smooth scroll behavior override for Lenis */
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+    pointer-events: none;
+}
+
+/* Text gradients */
+.text-gradient-primary {
+    background: linear-gradient(
+        135deg,
+        var(--primary) 0%,
+        var(--primary-light) 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.text-gradient-secondary {
+    background: linear-gradient(
+        135deg,
+        var(--secondary) 0%,
+        var(--secondary-light) 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Heading styles with Montserrat */
+h1,
+h2,
+h3,
+.heading {
+    font-family: var(--font-montserrat), sans-serif;
+    font-weight: 600;
+}
+
+h4,
+h5,
+h6,
+.subheading {
+    font-family: var(--font-montserrat), sans-serif;
+    font-weight: 500;
+}
+
+/* Text Animation Classes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes blurIn {
+    from {
+        opacity: 0;
+        filter: blur(20px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+    }
+}
+
+@keyframes glowPulse {
+    0%,
+    100% {
+        text-shadow: 0 0 20px rgba(233, 189, 32, 0.5);
+    }
+    50% {
+        text-shadow:
+            0 0 40px rgba(233, 189, 32, 0.8),
+            0 0 60px rgba(233, 189, 32, 0.4);
+    }
+}
+
+@keyframes letterSpacing {
+    from {
+        letter-spacing: 0.5em;
+        opacity: 0;
+    }
+    to {
+        letter-spacing: normal;
+        opacity: 1;
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in-scale {
+    animation: fadeInScale 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-left {
+    animation: slideInLeft 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-right {
+    animation: slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-blur-in {
+    animation: blurIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-glow-pulse {
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+.animate-letter-spacing {
+    animation: letterSpacing 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Staggered animation delays */
+.delay-100 {
+    animation-delay: 0.1s;
+}
+.delay-200 {
+    animation-delay: 0.2s;
+}
+.delay-300 {
+    animation-delay: 0.3s;
+}
+.delay-400 {
+    animation-delay: 0.4s;
+}
+.delay-500 {
+    animation-delay: 0.5s;
+}
+.delay-600 {
+    animation-delay: 0.6s;
+}
+.delay-700 {
+    animation-delay: 0.7s;
+}
+.delay-800 {
+    animation-delay: 0.8s;
+}
+
+/* Initially hidden for animations */
+.animate-on-visible {
+    opacity: 0;
+}
+
+/* Loading screen */
+.loading-screen {
+    position: fixed;
+    inset: 0;
+    background: var(--black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    transition: opacity 0.5s ease-out;
+}
+
+.loading-screen.fade-out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Grainy texture overlay - applies to raised elements */
+.glass-grain {
+    position: relative;
+    overflow: hidden;
+}
+
+.glass-grain::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.15;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    border-radius: inherit;
+}
+
+/* Glass morphism effect with subtle grain */
+.glass {
+    background: rgba(42, 48, 50, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(254, 248, 249, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.glass::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.08;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    border-radius: inherit;
+}
+
+/* Amharic font support */
+@font-face {
+    font-family: "Noto Sans Ethiopic";
+    src: url("https://fonts.gstatic.com/s/notosansethiopic/v47/7cHPv50vjIepfJVOZZgcpQ5B9FBTH89IdCMBSc63muH1Oi0.woff2")
+        format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Sans Ethiopic";
+    src: url("https://fonts.gstatic.com/s/notosansethiopic/v47/7cHPv50vjIepfJVOZZgcpQ5B9FBTH89IdCMBSc63muH1Oi0.woff2")
+        format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+html[lang="am"] body {
+    font-family: "Noto Sans Ethiopic", var(--font-montserrat), sans-serif;
+}
+
+html[lang="am"] h1,
+html[lang="am"] h2,
+html[lang="am"] h3,
+html[lang="am"] .heading {
+    font-family: "Noto Sans Ethiopic", var(--font-montserrat), sans-serif;
+    font-weight: 700;
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-montserrat), Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Hide scrollbar but allow scrolling */
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Glow effects */
+.glow-primary {
+    box-shadow: 0 0 30px rgba(233, 189, 32, 0.3);
+}
+
+.glow-secondary {
+    box-shadow: 0 0 30px rgba(25, 163, 153, 0.3);
+}
+
+/* Footer styles */
+.footer-section {
+    position: relative;
+    z-index: 50;
+    background: linear-gradient(to bottom, transparent 0%, var(--black) 20%);
+}
